@@ -1,0 +1,9 @@
+cartopy
+ipinfo
+ipython
+matplotlib
+numpy
+pandas
+plotly
+pyspark
+tqdm
